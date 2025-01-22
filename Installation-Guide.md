@@ -7,7 +7,7 @@ For our recommendation if you're just starting out to code and found your way to
 We're currently working on releasing our own vscode extension for this very Language. So when that releases check on our [Twitter](https://x.com/NxiumUpdates) for updates.
 
 **Installing Dependencies**
-NextLanguauge is a programming language completely based on Javascript, which tends to use Nodejs and NPM as a required dependent for the language to run. Installing these is essential.
+NextLanguauge is a programming language based on Javascript and C++, which tends to use Nodejs and NPM as a required dependent for the language to run. Installing these is essential.
 
 ## How to install NextLanguage
 
